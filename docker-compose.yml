@@ -1,0 +1,22 @@
+version: '3.9'
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - '3000:3000'
+
+  signaling:
+    build: ./signaling-server
+    ports:
+      - '8080:8080'
+
+  replay:
+    build: ./replay-service
+    ports:
+      - '8090:8090'
+
+  sfu:
+    build: ./mediasoup-sfu
+    ports:
+      - '40000-40100:40000-40100/udp'

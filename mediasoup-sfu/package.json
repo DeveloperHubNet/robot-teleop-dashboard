@@ -1,0 +1,14 @@
+{
+  "name": "mediasoup-sfu",
+  "scripts": {
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "express": "^4.22.2",
+    "mediasoup": "3.14.7"
+  },
+  "devDependencies": {
+    "ts-node": "10.9.2",
+    "typescript": "5.4.5"
+  }
+}

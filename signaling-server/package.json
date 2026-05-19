@@ -1,0 +1,16 @@
+{
+  "name": "signaling-server",
+  "scripts": {
+    "dev": "ts-node src/index.ts"
+  },
+  "dependencies": {
+    "cors": "2.8.5",
+    "express": "^4.22.2",
+    "socket.io": "^4.2.0"
+  },
+  "devDependencies": {
+    "@types/express": "5.0.1",
+    "ts-node": "10.9.2",
+    "typescript": "5.4.5"
+  }
+}
