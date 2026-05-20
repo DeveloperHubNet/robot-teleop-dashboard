@@ -1,4 +1,4 @@
-=>Install Frontend Dependencies
+->Install Frontend Dependencies
 Go into frontend:
 
 cd frontend
